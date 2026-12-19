@@ -6,6 +6,10 @@ SynapseNode Orbit is a wide display typeface with angular letterforms and diagon
 
 The font supports English, Russian, Ukrainian, and Belarusian. It also includes numerals, punctuation, mathematical symbols, and arrows.
 
+[![SynapseNode Orbit in motion — English and Russian type samples](./media/Studio.gif)](./media/Studio.mp4)
+
+[Watch the full-resolution demo](./media/Studio.mp4) · 12 seconds · 1080p · 60 fps
+
 ## Installation
 
 1. Download [SynapseNode-Orbit.ttf](./SynapseNode-Orbit.ttf).
